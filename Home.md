@@ -2,7 +2,7 @@
 
 ## FRC830 2024-Tasks Wiki:
 Find out how to edit this wiki to add and modify pages and content:
-* [FRC830 2024-Tasks Wiki](../Editing-How-to-use-and-edit-the-FRC830-Wiki)
+* [How-to use & edit the FRC830 2024-Tasks Wiki](../How-to-use-and-edit-the-FRC830-Wiki)
 
 ## FRC830 Github Project Taskboard:
 Find info about the FRC Team 830 project Taskboard here: [FRC830 Taskboard](../Taskboard)
