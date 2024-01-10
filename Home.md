@@ -6,7 +6,8 @@ Find out how to edit this wiki to add and modify pages and content:
 
 ## FRC830 Github Project Taskboard:
 Find info about Github project management and how-to use the FRC Team 830 project Taskboard here: 
-* [How to use the Taskboard](../Taskboard)
+* [How to use the Taskboard](../Taskboard-How-To)
+
 
 
 Access the FRC830 Project Taskboard here:
