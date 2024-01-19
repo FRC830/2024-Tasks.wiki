@@ -7,6 +7,11 @@
 
 
 ## Note/Ring Intake Mechanisms examples
+ 
+### [2024 Ri3D] Unqualified Quokkas: Intake on an Arm that extends over the bumper
+https://www.youtube.com/watch?v=iOz55ATplok
+
+[![2024 Ri3D - Unqualified Quokkas: Intake & Launcher](https://img.youtube.com/watch?v=iOz55ATplok/0.jpg)](https://www.youtube.com/watch?v=iOz55ATplok)
 
 
 ## Launcher Mechanisms of Interest
