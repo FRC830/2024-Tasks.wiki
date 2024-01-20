@@ -9,6 +9,12 @@
 
 ### Check out the **Robot in 3 Days (Ri3D)** teams that are posting their experiments and progress online
 
+#### Search YouTube for videos labeled **Ri3D**
+Add any teams you find and links to their YouTube videos page below
+
+[YouTube Search: Ri3D](https://www.youtube.com/results?search_query=Ri3D)
+
+
 * [Top CRESCENDO Robot in 3 Days Builds | Rankings](https://www.chiefdelphi.com/t/top-crescendo-robot-in-3-days-builds-rankings/450355)
 * [![Top CRESCENDO Robot in 3 Days Builds | First Updates Now](https://img.youtube.com/vi/QpZLpU6u2BY/0.jpg)](https://www.youtube.com/watch?v=QpZLpU6u2BY)
 
@@ -35,12 +41,6 @@ Ranking | Team | Practicality | Performance | Wow Factor
 
 
 
-
-
-### Search YouTube for videos labeled **Ri3D**
-Add any teams you find and links to their YouTube videos page below
-
-* https://www.youtube.com/results?search_query=Ri3D
 
 
 ## Examples of some of the teams below:
