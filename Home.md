@@ -14,4 +14,10 @@ Access the FRC830 Project Taskboard here:
 * [Access the FRC830 Taskboard](https://github.com/orgs/FRC830/projects/4)
 
 
+## Research on Robot-in-3-Days (Ri3D) team videos
+* [FIRST Robotics Team Videos & Mechanism Research](https://github.com/FRC830/2024-Tasks/wiki/FIRST-Robotics-Team-Research-and-Videos)
+
+* Add links to Ri3D teams and videos here: [Ri3D Team links](https://github.com/FRC830/2024-Tasks/wiki/Robot-in-3-Days-Teams-Links)
+
+
 
