@@ -21,4 +21,10 @@ https://www.youtube.com/watch?v=iOz55ATplok
 
 ## Place `Note` into `Amp` examples
 
-## 
+## Shoot `Note` into `Trap` examples
+https://www.youtube.com/watch?v=JV5lae_dwTc
+https://www.youtube.com/shorts/m6T4OJoIV4M
+
+## `Climber` mechanisms
+https://www.youtube.com/watch?v=TKs_UDj4Ej0
+
