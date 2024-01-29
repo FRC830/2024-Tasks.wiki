@@ -1,4 +1,4 @@
-# How-To Genreate G-Code from an OnShape CAD design using Fusion 360
+# How-To Genereate G-Code from an OnShape CAD design using Fusion 360
 
 ## Why are we doing this
 
