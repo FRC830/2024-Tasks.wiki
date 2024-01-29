@@ -33,13 +33,38 @@ These 2 links provide some reasonably verbose instructions (with screenshots), a
 * switch from *DESIGN* mode to *MANUFACTURE* mode
 * import the CNC tool/materials template into the Template Library (if not already there)
    * select one or more of the materials template `.xml` files from Google Drive [RatPack Robotics 830] shared folder
-   * _/RatPack Robotics 830/RartPack Multi-Year documents/OmioCNC/_
-   * download the `.xml` files 
+      * _/RatPack Robotics 830/RartPack Multi-Year documents/OmioCNC/_
+      * https://drive.google.com/drive/folders/11rJ4_0Yw-heFnpnlSU01otWb9o0s5TxA?usp=drive_link
+   * download the `.xml` files to a local folder and then rename the file to remove the .xml extension so it is importable by Fusion 360
+      * if you do not remove the `.xml` suffix, Fusion 360 will refuse to find/see the file as a compatible/usable template
+   * import the downloaded template file using the *Manage* tab to access the Template Library
+      * scroll down to Template Library > My Templates > Local 
+      * navigate to the folder containing the downloaded template file and select it to import it
+
+### Setup a new CNC toolpath to make the part
+Create a new CAM _Setup_ for your part design, using the correct template that matches your material and CNC milling tool
+* this opens a pop-up box where you can set the _Work Coordinate System (WCS)_, _Stock Size_ and _Model Orientation_ for the new CNC setup
+* it is important to set the *work coordinate system* to match your CNC milling machine, so figure out what directions are X,Y, & Z on the machine
+
+Select the proper orientation for the CNC milling bed and part to be milled
+* Z-axis oriented _UP_ in the same direction of the milling tool
+* Y-axis oriented _lengthwise_ along the milling table surface starting from the furthest right edge and running to the left edge
+* X-axis oriented laterally _back into_ the image/screen matching the milling table surface from the front edge to the back edge
+
+Once you have the coordinate properly set, set up the stock size and orient your model to match the stock
+* Set your Stock size:
+   * measure the material you are cutting (and that you will screw down onto the MDF board on the CNC mill bed)
+   * add those measurements into the _Setup | Stock_ tab - this should show a sheet/box that resembles the material you will be milling
+
+* Move your model to match the material orientation
+   * Use the _Move_ option to reorient your material so that it fits into the Stock material outline
 
 
-### Setup  
-* select the proper orientation for the part to be milled
-   * Z-axis oriented _UP_ in the same direction of the milling tool
-   * Y-axis oriented lengthwise along the milling table surface
-   * X-axis oriented laterally into the image/screen matching the milling table surface 
+
+
+
+
+
+
+
 
